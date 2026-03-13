@@ -1,0 +1,5 @@
+{
+  "name": "PSMA PET/CT NLP Extractor",
+  "description": "Advanced NLP Model for Extracting Prostate Cancer Patient Data from PSMA PET/CT Reports.",
+  "requestFramePermissions": []
+}
